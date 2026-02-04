@@ -1,0 +1,7 @@
+{
+  "name": "SIÊU APP VIP PRO: AI REFACTORING ENGINE",
+  "description": "Nền tảng tái cấu trúc mã nguồn thông minh, hỗ trợ đa ngôn ngữ, tự động tối ưu hóa và chuyển đổi kiến trúc code với sức mạnh của Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
